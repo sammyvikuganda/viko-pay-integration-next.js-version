@@ -14,6 +14,7 @@
     "viko-pay": "^1.0.3"
   },
   "devDependencies": {
+    "@types/node": "^24.7.0",
     "@types/react": "19.2.2",
     "typescript": "5.9.3"
   }
