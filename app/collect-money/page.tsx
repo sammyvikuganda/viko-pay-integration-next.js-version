@@ -38,7 +38,7 @@ export default function CollectPage() {
         placeholder="Amount"
         type="number"
         value={amount}
-        onChange={(e) => setAmount(Number(e.target.value))}  {/* ✅ FIXED */}
+        onChange={(e) => setAmount(Number(e.target.value))}
         style={{ display: "block", margin: "10px 0" }}
       />
 
