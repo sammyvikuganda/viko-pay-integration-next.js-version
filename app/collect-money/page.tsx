@@ -26,8 +26,22 @@ export default function CollectPage() {
   return (
     <div style={{ padding: "30px" }}>
       <h2>Collect Money</h2>
-      <input placeholder="Phone number" value={phone} onChange={e => setPhone(e.target.value)} style={{ display: "block", margin: "10px 0" }} />
-      <input placeholder="Amount" type="number" value={amount} onChange={e => setAmount(e.target.value)} style={{ display: "block", margin: "10px 0" }} />
+
+      <input
+        placeholder="Phone number"
+        value={phone}
+        onChange={(e) => setPhone(e.target.value)}
+        style={{ display: "block", margin: "10px 0" }}
+      />
+
+      <input
+        placeholder="Amount"
+        type="number"
+        value={amount}
+        onChange={(e) => setAmount(Number(e.target.value))}  {/* ✅ FIXED */}
+        style={{ display: "block", margin: "10px 0" }}
+      />
+
       <button onClick={handleCollect}>Request Money</button>
       <pre>{message}</pre>
     </div>
