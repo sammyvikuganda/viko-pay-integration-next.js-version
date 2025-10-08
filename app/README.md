@@ -8,7 +8,7 @@ Live Repo: [github.com/sammyvikuganda/viko-pay-integration-next.js-version](http
 
 ## 🌍 About This Project
 
-This project was built by **[@sammyvikuganda](https://github.com/sammyvikuganda)** to support **Viko Pay**, a modern SDK for handling mobile money payments in Uganda.  
+This project was built by **Top Developer** to support **Viko Pay**, a modern SDK for handling mobile money payments in Uganda.  
 It demonstrates how to **collect** and **send** money using **Next.js (App Router)** and the official **Viko Pay SDK**.
 
 Perfect for:
@@ -124,6 +124,6 @@ Add your environment variables (`VIKO_PAY_API_KEY`, `VIKO_PAY_ACCOUNT_NUMBER`) i
 
 ## 🧾 License
 
-MIT © [Top developer](https://github.com/sammyvikuganda)
+MIT © Top Developer
 
 > Built with ❤️ in support of the **Viko Pay** community.
