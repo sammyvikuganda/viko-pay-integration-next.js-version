@@ -7,8 +7,8 @@ export async function POST(req: Request) {
 
   try {
     const response = await sendMoney({
-      apiKey: "d73603948256697ce5556c2f2b872ef2",
-      accountNumber: "VT34286750141",
+      apiKey: "YOUR_API_KEY_HERE",
+      accountNumber: "YOUR_ACCOUNT_NUMBER_HERE",
       phoneNumber,
       amount: Number(amount),
       reference: `ref-${Date.now()}`,
@@ -17,6 +17,9 @@ export async function POST(req: Request) {
 
     return NextResponse.json(response);
   } catch (err: any) {
-    return NextResponse.json({ error: err.message || "Something went wrong" }, { status: 500 });
+    return NextResponse.json(
+      { error: err.message || "Something went wrong" },
+      { status: 500 }
+    );
   }
 }
