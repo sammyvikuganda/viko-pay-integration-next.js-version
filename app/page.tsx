@@ -17,24 +17,27 @@ export default function HomePage() {
         background: "transparent",
       }}
     >
+      {/* Background Gradients */}
       <div
         style={{
           position: "fixed",
-          top: "0",
-          left: "0",
-          right: "0",
-          bottom: "0",
-          background: "radial-gradient(circle at 20% 80%, rgba(120, 119, 198, 0.3) 0%, transparent 50%), radial-gradient(circle at 80% 20%, rgba(255, 119, 198, 0.3) 0%, transparent 50%), radial-gradient(circle at 40% 40%, rgba(120, 219, 255, 0.2) 0%, transparent 50%)",
-          zIndex: "-1",
+          top: 0,
+          left: 0,
+          right: 0,
+          bottom: 0,
+          background:
+            "radial-gradient(circle at 20% 80%, rgba(120, 119, 198, 0.3) 0%, transparent 50%), radial-gradient(circle at 80% 20%, rgba(255, 119, 198, 0.3) 0%, transparent 50%), radial-gradient(circle at 40% 40%, rgba(120, 219, 255, 0.2) 0%, transparent 50%)",
+          zIndex: -1,
         }}
       />
 
+      {/* Header */}
       <header
         style={{
           position: "fixed",
-          top: "0",
-          left: "0",
-          right: "0",
+          top: 0,
+          left: 0,
+          right: 0,
           height: "60px",
           backgroundColor: "white",
           display: "flex",
@@ -42,7 +45,7 @@ export default function HomePage() {
           alignItems: "center",
           padding: "0 20px",
           borderBottom: "1px solid rgba(0, 0, 0, 0.1)",
-          zIndex: "100",
+          zIndex: 100,
           boxShadow: "0 2px 10px rgba(0,0,0,0.1)",
         }}
       >
@@ -92,33 +95,28 @@ export default function HomePage() {
               }}
             />
           </button>
-          
-          <div 
-            style={{ 
-              fontSize: "18px", 
-              fontWeight: "600", 
-              color: "#1e293b" 
-            }}
-          >
+
+          <div style={{ fontSize: "18px", fontWeight: "600", color: "#1e293b" }}>
             Test Page
           </div>
         </div>
-        
-        <div style={{ width: "40px" }}></div>
+
+        <div style={{ width: "40px" }} />
       </header>
 
+      {/* Sidebar Menu */}
       <div
         style={{
           position: "fixed",
           top: "60px",
-          left: "0",
+          left: 0,
           width: "200px",
           height: "calc(100vh - 60px)",
           backgroundColor: "white",
           boxShadow: "5px 0 15px rgba(0,0,0,0.1)",
           transform: isMenuOpen ? "translateX(0)" : "translateX(-100%)",
           transition: "transform 0.3s ease",
-          zIndex: "90",
+          zIndex: 90,
           padding: "20px 12px",
           display: "flex",
           flexDirection: "column",
@@ -128,136 +126,61 @@ export default function HomePage() {
         <h3 style={{ fontSize: "16px", fontWeight: "600", color: "#1e293b", marginBottom: "12px" }}>
           Menu
         </h3>
-        
-        <Link 
-          href="/dashboard" 
-          style={{
-            padding: "10px 12px",
-            borderRadius: "6px",
-            color: "#64748b",
-            textDecoration: "none",
-            transition: "all 0.2s ease",
-            fontSize: "14px",
-          }}
-          onMouseEnter={(e) => {
-            e.target.style.backgroundColor = "#f1f5f9";
-            e.target.style.color = "#1e293b";
-          }}
-          onMouseLeave={(e) => {
-            e.target.style.backgroundColor = "transparent";
-            e.target.style.color = "#64748b";
-          }}
-        >
-          Dashboard
-        </Link>
-        
-        <Link 
-          href="/collect-money" 
-          style={{
-            padding: "10px 12px",
-            borderRadius: "6px",
-            color: "#64748b",
-            textDecoration: "none",
-            transition: "all 0.2s ease",
-            fontSize: "14px",
-          }}
-          onMouseEnter={(e) => {
-            e.target.style.backgroundColor = "#f1f5f9";
-            e.target.style.color = "#1e293b";
-          }}
-          onMouseLeave={(e) => {
-            e.target.style.backgroundColor = "transparent";
-            e.target.style.color = "#64748b";
-          }}
-        >
-          Collect Money
-        </Link>
-        
-        <Link 
-          href="/send-money" 
-          style={{
-            padding: "10px 12px",
-            borderRadius: "6px",
-            color: "#64748b",
-            textDecoration: "none",
-            transition: "all 0.2s ease",
-            fontSize: "14px",
-          }}
-          onMouseEnter={(e) => {
-            e.target.style.backgroundColor = "#f1f5f9";
-            e.target.style.color = "#1e293b";
-          }}
-          onMouseLeave={(e) => {
-            e.target.style.backgroundColor = "transparent";
-            e.target.style.color = "#64748b";
-          }}
-        >
-          Send Money
-        </Link>
-        
-        <Link 
-          href="/transactions" 
-          style={{
-            padding: "10px 12px",
-            borderRadius: "6px",
-            color: "#64748b",
-            textDecoration: "none",
-            transition: "all 0.2s ease",
-            fontSize: "14px",
-          }}
-          onMouseEnter={(e) => {
-            e.target.style.backgroundColor = "#f1f5f9";
-            e.target.style.color = "#1e293b";
-          }}
-          onMouseLeave={(e) => {
-            e.target.style.backgroundColor = "transparent";
-            e.target.style.color = "#64748b";
-          }}
-        >
-          Transactions
-        </Link>
-        
-        <Link 
-          href="/settings" 
-          style={{
-            padding: "10px 12px",
-            borderRadius: "6px",
-            color: "#64748b",
-            textDecoration: "none",
-            transition: "all 0.2s ease",
-            fontSize: "14px",
-          }}
-          onMouseEnter={(e) => {
-            e.target.style.backgroundColor = "#f1f5f9";
-            e.target.style.color = "#1e293b";
-          }}
-          onMouseLeave={(e) => {
-            e.target.style.backgroundColor = "transparent";
-            e.target.style.color = "#64748b";
-          }}
-        >
-          Settings
-        </Link>
+
+        {[
+          { label: "Dashboard", href: "/dashboard" },
+          { label: "Collect Money", href: "/collect-money" },
+          { label: "Send Money", href: "/send-money" },
+          { label: "Transactions", href: "/transactions" },
+          { label: "Settings", href: "/settings" },
+        ].map((item) => (
+          <Link
+            key={item.href}
+            href={item.href}
+            style={{
+              padding: "10px 12px",
+              borderRadius: "6px",
+              color: "#64748b",
+              textDecoration: "none",
+              transition: "all 0.2s ease",
+              fontSize: "14px",
+            }}
+            onMouseEnter={(e) => {
+              const target = e.target as HTMLElement;
+              target.style.backgroundColor = "#f1f5f9";
+              target.style.color = "#1e293b";
+            }}
+            onMouseLeave={(e) => {
+              const target = e.target as HTMLElement;
+              target.style.backgroundColor = "transparent";
+              target.style.color = "#64748b";
+            }}
+          >
+            {item.label}
+          </Link>
+        ))}
       </div>
 
+      {/* Overlay */}
       {isMenuOpen && (
         <div
           onClick={() => setIsMenuOpen(false)}
           style={{
             position: "fixed",
             top: "60px",
-            left: "0",
+            left: 0,
             width: "100%",
             height: "calc(100vh - 60px)",
             backgroundColor: "rgba(0,0,0,0.3)",
-            zIndex: "80",
+            zIndex: 80,
           }}
         />
       )}
 
+      {/* Main Content */}
       <main
         style={{
-          flex: "1",
+          flex: 1,
           display: "flex",
           flexDirection: "column",
           justifyContent: "flex-start",
@@ -268,24 +191,28 @@ export default function HomePage() {
           background: "transparent",
         }}
       >
-        <h1 style={{ 
-          fontSize: "28px", 
-          fontWeight: "bold", 
-          color: "#1e293b", 
-          textAlign: "center",
-          marginBottom: "16px",
-          marginTop: "20px",
-        }}>
+        <h1
+          style={{
+            fontSize: "28px",
+            fontWeight: "bold",
+            color: "#1e293b",
+            textAlign: "center",
+            marginBottom: "16px",
+            marginTop: "20px",
+          }}
+        >
           Viko Pay Next.js Integration Example
         </h1>
 
-        <div style={{ 
-          display: "flex", 
-          flexDirection: "column", 
-          gap: "16px", 
-          width: "100%", 
-          maxWidth: "300px" 
-        }}>
+        <div
+          style={{
+            display: "flex",
+            flexDirection: "column",
+            gap: "16px",
+            width: "100%",
+            maxWidth: "300px",
+          }}
+        >
           <Link href="/collect-money" style={{ textDecoration: "none", width: "100%" }}>
             <button
               style={{
@@ -302,14 +229,16 @@ export default function HomePage() {
                 boxShadow: "0 4px 6px rgba(37, 99, 235, 0.2)",
               }}
               onMouseEnter={(e) => {
-                e.target.style.backgroundColor = "#1d4ed8";
-                e.target.style.transform = "translateY(-2px)";
-                e.target.style.boxShadow = "0 6px 8px rgba(37, 99, 235, 0.3)";
+                const target = e.target as HTMLElement;
+                target.style.backgroundColor = "#1d4ed8";
+                target.style.transform = "translateY(-2px)";
+                target.style.boxShadow = "0 6px 8px rgba(37, 99, 235, 0.3)";
               }}
               onMouseLeave={(e) => {
-                e.target.style.backgroundColor = "#2563eb";
-                e.target.style.transform = "translateY(0)";
-                e.target.style.boxShadow = "0 4px 6px rgba(37, 99, 235, 0.2)";
+                const target = e.target as HTMLElement;
+                target.style.backgroundColor = "#2563eb";
+                target.style.transform = "translateY(0)";
+                target.style.boxShadow = "0 4px 6px rgba(37, 99, 235, 0.2)";
               }}
             >
               Collect Money
@@ -332,14 +261,16 @@ export default function HomePage() {
                 boxShadow: "0 4px 6px rgba(16, 185, 129, 0.2)",
               }}
               onMouseEnter={(e) => {
-                e.target.style.backgroundColor = "#059669";
-                e.target.style.transform = "translateY(-2px)";
-                e.target.style.boxShadow = "0 6px 8px rgba(16, 185, 129, 0.3)";
+                const target = e.target as HTMLElement;
+                target.style.backgroundColor = "#059669";
+                target.style.transform = "translateY(-2px)";
+                target.style.boxShadow = "0 6px 8px rgba(16, 185, 129, 0.3)";
               }}
               onMouseLeave={(e) => {
-                e.target.style.backgroundColor = "#10b981";
-                e.target.style.transform = "translateY(0)";
-                e.target.style.boxShadow = "0 4px 6px rgba(16, 185, 129, 0.2)";
+                const target = e.target as HTMLElement;
+                target.style.backgroundColor = "#10b981";
+                target.style.transform = "translateY(0)";
+                target.style.boxShadow = "0 4px 6px rgba(16, 185, 129, 0.2)";
               }}
             >
               Send Money
